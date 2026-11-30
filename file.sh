@@ -1,1 +1,1 @@
-echo "Current date and time is $(date)"
+echo "Current Date and time is $(date)"
